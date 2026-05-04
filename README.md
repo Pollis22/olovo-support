@@ -17,7 +17,8 @@ olovo-support/
 ├── agent/
 │   ├── system_prompt.md    # ElevenLabs ConvAI system prompt for "Olive"
 │   ├── greeting.md         # First-message line + alternates
-│   └── rag.md              # Knowledge base — upload as agent KB doc
+│   ├── rag.md              # Knowledge base — upload as agent KB doc
+│   └── intake_and_transfer.md # Intake fields + phone transfer setup notes
 ├── README.md
 └── .gitignore
 ```
@@ -48,7 +49,26 @@ To configure the agent itself in ElevenLabs:
 3. **System prompt** — paste the contents of [`agent/system_prompt.md`](agent/system_prompt.md) into the agent's system-prompt field.
 4. **First message / greeting** — paste the primary line from [`agent/greeting.md`](agent/greeting.md) into the agent's first-message field. Use one of the alternates if you want a different opener.
 5. **Knowledge base** — upload [`agent/rag.md`](agent/rag.md) as a knowledge document on the agent so Olive answers from canonical OLOVO facts instead of guessing.
-6. **Agent ID** — copy the agent's ID and paste it into `index.html` (replacing the current ID) if you want to swap agents.
+6. **Intake and transfer** — use [`agent/intake_and_transfer.md`](agent/intake_and_transfer.md) to configure data collection fields and phone-transfer behavior.
+7. **Agent ID** — copy the agent's ID and paste it into `index.html` (replacing the current ID) if you want to swap agents.
+
+### Intake and phone transfer
+
+Olive is now prompt-ready to collect intake information before escalation:
+
+- Caller name
+- Company or organization
+- Role/title
+- Phone and email
+- Project location
+- Application type
+- Site or power need
+- Timeline
+- Preferred next step
+
+The default transfer destination is **+1 877-520-5554**, OLOVO Energy's main line.
+
+Important: the web widget can collect intake and guide users to call OLOVO, but live phone transfer requires a telephony-enabled ElevenLabs setup, such as an ElevenLabs phone agent, SIP trunk, Twilio, Genesys, or another supported telephony/contact-center path. Use `agent/intake_and_transfer.md` as the implementation checklist.
 
 ---
 
