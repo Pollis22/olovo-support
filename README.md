@@ -1,6 +1,6 @@
 # OLOVO Support
 
-A single-page, branded customer support site for **OLOVO Energy**, embedding an **ElevenLabs ConvAI** voice agent ("Olive") and a vanilla-JS FAQ. Pure HTML/CSS/JS — no build step, no bundlers, no backend, no `package.json`. Open `index.html` and it runs.
+A single-page, branded customer support site for **OLOVO Energy**, embedding an **ElevenLabs ConvAI** voice agent ("Ollie") and a vanilla-JS FAQ. Pure HTML/CSS/JS — no build step, no bundlers, no backend, no `package.json`. Open `index.html` and it runs.
 
 The visual style mirrors olovoenergy.com: pure black surfaces, white type, Raleway/Montserrat, white pill CTAs, and the live-site footer layout.
 
@@ -15,7 +15,7 @@ olovo-support/
 ├── script.js               # Mobile nav toggle, smooth scroll
 ├── assets/                 # Local image overrides if you choose to download CDN images
 ├── agent/
-│   ├── system_prompt.md    # ElevenLabs ConvAI system prompt for "Olive"
+│   ├── system_prompt.md    # ElevenLabs ConvAI system prompt for "Ollie"
 │   ├── greeting.md         # First-message line + alternates
 │   ├── rag.md              # Knowledge base — upload as agent KB doc
 │   └── intake_and_transfer.md # Intake fields + phone transfer setup notes
@@ -48,13 +48,13 @@ To configure the agent itself in ElevenLabs:
 2. Create or open the agent that will own this page.
 3. **System prompt** — paste the contents of [`agent/system_prompt.md`](agent/system_prompt.md) into the agent's system-prompt field.
 4. **First message / greeting** — paste the primary line from [`agent/greeting.md`](agent/greeting.md) into the agent's first-message field. Use one of the alternates if you want a different opener.
-5. **Knowledge base** — upload [`agent/rag.md`](agent/rag.md) as a knowledge document on the agent so Olive answers from canonical OLOVO facts instead of guessing.
+5. **Knowledge base** — upload [`agent/rag.md`](agent/rag.md) as a knowledge document on the agent so Ollie answers from canonical OLOVO facts instead of guessing.
 6. **Intake and transfer** — use [`agent/intake_and_transfer.md`](agent/intake_and_transfer.md) to configure data collection fields and phone-transfer behavior.
 7. **Agent ID** — copy the agent's ID and paste it into `index.html` (replacing the current ID) if you want to swap agents.
 
 ### Intake and phone transfer
 
-Olive is now prompt-ready to collect intake information before escalation:
+Ollie is now prompt-ready to collect intake information before escalation:
 
 - Caller name
 - Company or organization

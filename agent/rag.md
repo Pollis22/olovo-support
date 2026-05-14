@@ -1,6 +1,6 @@
 # OLOVO Energy — Knowledge Base (RAG Source)
 
-This document is the canonical knowledge source for the **Olive** voice agent. Upload it as a knowledge document on the ElevenLabs ConvAI agent.
+This document is the canonical knowledge source for the **Ollie** voice agent. Upload it as a knowledge document on the ElevenLabs ConvAI agent.
 
 ---
 
